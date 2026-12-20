@@ -8,7 +8,7 @@ hl.window_rule({match={title="^(Picture-in-Picture)$"}, float=1, pin=1, keep_asp
 hl.window_rule({match={class="^(gamescope)$"}, no_blur=1, fullscreen=1})
 hl.window_rule({match={class="steam_app_.*"}, no_blur=1, fullscreen=1})
 hl.window_rule({match={class="^(com.github.th-ch.youtube-music)$"}, opacity="0.75 0.65 override"})
-hl.window_rule({match={title=".*- YouTube — Zen Browser"}, opacity="1 override"})
+hl.window_rule({match={title=".*- YouTube — Zen Browser.*"}, opacity="1 override"})
 hl.window_rule({match={class="^(org.jellyfin.JellyfinDesktop)$"}, opacity="1 override"})
 hl.window_rule({match={class="^(signal)$"}, opacity="0.9 0.8 override"})
 hl.window_rule({name="clipdeck-popup",match={title="^clipdeck$"},float=true,center=true,size={900,600},stay_focused=true,dim_around=true})
