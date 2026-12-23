@@ -55,6 +55,7 @@ hl.bind("CTRL + SHIFT + Escape", hl.dsp.exec_cmd("ghostty -e btop --force-utf"))
 hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("flatpak run org.jellyfin.JellyfinDesktop"))
 hl.bind("SUPER + R", hl.dsp.exec_cmd("~/Applications/screentone.AppImage"))
 hl.bind("SUPER + CTRL + M", hl.dsp.exec_cmd("tauon"))
+hl.bind("SHIFT + Pause", hl.dsp.send_shortcut({ mods = "CTRL SUPER", key = "Space", window = "class:com.obsproject.Studio"}))
 
 hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m output -m active -o ~/Pictures/Screenshots/"))
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("hyprshot -m region -z -o ~/Pictures/Screenshots/"))
